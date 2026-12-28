@@ -11,7 +11,7 @@
   "license": "ISC",
   "dependencies": {
     "bitly": "^7.1.2",
-    "firebase": "^9.17.1",
-    "firebase-functions": "^4.2.1"
+    "firebase": "^13.5.1",
+    "firebase-functions": "^4.9.0"
   }
 }
